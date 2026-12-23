@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retail Sales & Customer Analytics Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f3f6fb;color:#172033;margin:0;padding:28px}
+h1{margin:0 0 6px} .sub{color:#5b6b82;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.card,.panel{background:white;border-radius:14px;padding:18px;box-shadow:0 3px 14px #00000012}
+.card span{display:block;color:#64748b;font-size:13px} .card strong{font-size:25px}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px;margin-top:16px}
+img{width:100%;height:auto} table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px;border-bottom:1px solid #e5eaf2;text-align:left}
+</style></head><body>
+<h1>Retail Sales &amp; Customer Analytics</h1>
+<p class="sub">Synthetic portfolio dataset · 3,000 orders · Python, Pandas, SQL (SQLite), Matplotlib</p>
+<section class="grid"><div class="card"><span>Revenue</span><strong>₹1.11 Cr</strong></div><div class="card"><span>Profit</span><strong>₹34.48 Lakh</strong></div><div class="card"><span>Orders</span><strong>3,000</strong></div><div class="card"><span>Customers</span><strong>732</strong></div><div class="card"><span>Avg. Order Value</span><strong>₹3,708</strong></div><div class="card"><span>Profit Margin</span><strong>31.0%</strong></div><div class="card"><span>Return Rate</span><strong>4.6%</strong></div><div class="card"><span>Avg. Rating</span><strong>4.08 / 5</strong></div></section>
+<section class="panels">
+<div class="panel"><img src="reports/monthly_revenue_trend.png" alt="Monthly revenue trend"></div>
+<div class="panel"><img src="reports/revenue_by_category.png" alt="Revenue by category"></div>
+<div class="panel"><img src="reports/revenue_by_region.png" alt="Revenue by region"></div>
+<div class="panel"><img src="reports/discount_vs_margin.png" alt="Discount versus margin"></div>
+<div class="panel"><h2>Top Products</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>category</th>
+      <th>product</th>
+      <th>orders</th>
+      <th>units</th>
+      <th>revenue</th>
+      <th>profit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Electronics</td>
+      <td>Smart Watch</td>
+      <td>205</td>
+      <td>405</td>
+      <td>1866670.08</td>
+      <td>392163.06</td>
+    </tr>
+    <tr>
+      <td>Home &amp; Kitchen</td>
+      <td>Air Fryer</td>
+      <td>127</td>
+      <td>261</td>
+      <td>1573204.77</td>
+      <td>513820.43</td>
+    </tr>
+    <tr>
+      <td>Fashion</td>
+      <td>Running Shoes</td>
+      <td>157</td>
+      <td>307</td>
+      <td>857351.05</td>
+      <td>347891.06</td>
+    </tr>
+    <tr>
+      <td>Electronics</td>
+      <td>Wireless Earbuds</td>
+      <td>186</td>
+      <td>354</td>
+      <td>819686.14</td>
+      <td>178222.69</td>
+    </tr>
+    <tr>
+      <td>Home &amp; Kitchen</td>
+      <td>Mixer Grinder</td>
+      <td>112</td>
+      <td>223</td>
+      <td>715065.80</td>
+      <td>235959.27</td>
+    </tr>
+  </tbody>
+</table></div>
+<div class="panel"><h2>Customer Segments (RFM)</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rfm_segment</th>
+      <th>customers</th>
+      <th>revenue</th>
+      <th>avg_orders</th>
+      <th>avg_recency_days</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Loyal</td>
+      <td>283</td>
+      <td>4249884.54</td>
+      <td>4.522968</td>
+      <td>26.936396</td>
+    </tr>
+    <tr>
+      <td>Regular</td>
+      <td>257</td>
+      <td>3161586.35</td>
+      <td>3.447471</td>
+      <td>95.373541</td>
+    </tr>
+    <tr>
+      <td>Champions</td>
+      <td>89</td>
+      <td>2955186.58</td>
+      <td>7.325843</td>
+      <td>47.247191</td>
+    </tr>
+    <tr>
+      <td>At Risk</td>
+      <td>67</td>
+      <td>607764.77</td>
+      <td>2.179104</td>
+      <td>240.238806</td>
+    </tr>
+    <tr>
+      <td>New / One-time</td>
+      <td>36</td>
+      <td>151023.22</td>
+      <td>1.000000</td>
+      <td>91.055556</td>
+    </tr>
+  </tbody>
+</table></div>
+</section></body></html>

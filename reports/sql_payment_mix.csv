@@ -1,0 +1,5 @@
+payment_method,orders,revenue,revenue_share_pct
+UPI,1450,5489051.58,49.34
+Card,910,3425416.42,30.79
+Cash,372,1291969.37,11.61
+Net Banking,268,919008.09,8.26

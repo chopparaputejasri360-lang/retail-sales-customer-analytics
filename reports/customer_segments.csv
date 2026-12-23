@@ -1,0 +1,6 @@
+rfm_segment,customers,revenue,avg_orders,avg_recency_days
+Loyal,283,4249884.54,4.52,26.94
+Regular,257,3161586.35,3.45,95.37
+Champions,89,2955186.58,7.33,47.25
+At Risk,67,607764.77,2.18,240.24
+New / One-time,36,151023.22,1.0,91.06
